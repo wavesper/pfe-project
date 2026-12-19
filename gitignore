@@ -1,0 +1,55 @@
+# ---------- Système ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*~
+
+# ---------- Houdini ----------
+# Sauvegardes automatiques (.hip, .hiplc, .hipnc)
+backup/
+*_bak[0-9]*.hip*
+*.hip~
+# Caches et simulations (à régénérer)
+geo/
+cache/
+sim/
+*.bgeo
+*.bgeo.sc
+*.sim
+*.simdata
+# Rendus
+render/
+renders/
+# Fichiers temporaires et verrous
+*.lock
+houdini.env.bak
+
+# ---------- Maya ----------
+# Sauvegardes et sauvegardes incrémentales
+autosave/
+incrementalSave/
+*.ma.swatches
+.mayaSwatches/
+mayaSwatches/
+# Rendus et données de rendu
+renderData/
+images/
+# Fichiers de session
+*.mel~
+*.py~
+*.pyc
+__pycache__/
+
+# ---------- ZBrush ----------
+# Sauvegardes et autosave
+AutoSave/
+Autosave/
+Backup/
+Backups/
+*.ZBK
+*.zbk
+# Exports lourds régénérables
+Exports/
+Renders/
