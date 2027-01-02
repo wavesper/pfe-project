@@ -1,0 +1,76 @@
+# =========================================================
+# .gitignore - Maya, Houdini, ZBrush, Substance 3D Painter
+# =========================================================
+
+# ---------- Operating system ----------
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------- Generic temporary files ----------
+*.tmp
+*.temp
+*.bak
+*.log
+*.swp
+*~
+
+# ---------- Maya ----------
+# Incremental saves, autosaves and crash files
+incrementalSave/
+autosave/
+*_crash.ma
+*_crash.mb
+*.ma.swatches
+*.mb.swatches
+.mayaSwatches/
+*.swatches
+
+# Playblasts, previews and caches
+playblasts/
+renderData/
+cache/
+*.mc
+*.mcx
+
+# Note: keep workspace.mel, it defines the project
+
+# ---------- Houdini ----------
+# Automatic backups
+backup/
+*_bak[0-30]*.hip
+*_bak[0-30]*.hiplc
+*_bak[0-30]*.hipnc
+
+# Simulations and geometry caches
+sim/
+flip/
+*.sim
+*.simdata
+*.bgeo
+*.bgeo.sc
+
+# Renderer intermediate files
+*.ifd
+*.ifd.sc
+
+# ---------- ZBrush ----------
+# QuickSaves and GoZ transfer files
+QuickSave/
+QuickSave*.ZPR
+*.GoZ
+GoZProjects/
+
+# ---------- Substance 3D Painter ----------
+# Autosaves
+*autosave*.spp
+
+# ---------- Python ----------
+__pycache__/
+*.pyc
+
+# ---------- Outputs (can be regenerated) ----------
+render/
+renders/
+export/temp/
